@@ -1,0 +1,98 @@
+# # Python-generated files
+# __pycache__/
+# *.py[oc]
+# build/
+# dist/
+# wheels/
+# *.egg-info
+
+# # Virtual environments
+# .venv
+# ==========================================
+# SEIZURE DETECTION PROJECT - GITIGNORE
+# ==========================================
+
+# ---------- DATASET ----------
+dataset/
+datasets/
+data/
+
+# ---------- GENERATED ARTIFACTS ----------
+artifacts/
+FINAL_CV_ARTI/
+dl_smoketest_arti/
+
+# ---------- TRAINED MODELS ----------
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.onnx
+*.h5
+*.keras
+*.model
+
+# ---------- MODEL CHECKPOINTS ----------
+checkpoints/
+weights/
+saved_models/
+
+# ---------- TRAINING OUTPUTS ----------
+runs/
+logs/
+tensorboard/
+wandb/
+
+# ---------- CALIBRATION & EVALUATION ----------
+*calibrated*.json
+*results*.json
+*metrics*.json
+*predictions*.csv
+
+# ---------- PYTHON ----------
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- ENVIRONMENTS ----------
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- JUPYTER ----------
+.ipynb_checkpoints/
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- TEMPORARY FILES ----------
+*.tmp
+*.temp
+*.bak
+*.log
+
+# ---------- ENVIRONMENT VARIABLES ----------
+.env
+.env.*
+!.env.example
+
+# ---------- BUILD OUTPUTS ----------
+build/
+dist/
+agy

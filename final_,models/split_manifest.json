@@ -1,0 +1,201 @@
+{
+  "canonical_channel_strategy": "most_common_complete_montage",
+  "canonical_channels": [
+    "FP1-F7",
+    "F7-T7",
+    "T7-P7",
+    "P7-O1",
+    "FP1-F3",
+    "F3-C3",
+    "C3-P3",
+    "P3-O1",
+    "FP2-F4",
+    "F4-C4",
+    "C4-P4",
+    "P4-O2",
+    "FP2-F8",
+    "F8-T8",
+    "T8-P8",
+    "P8-O2",
+    "FZ-CZ",
+    "CZ-PZ",
+    "P7-T7",
+    "T7-FT9",
+    "FT9-FT10",
+    "FT10-T8"
+  ],
+  "dev_patients": [
+    "CHB12",
+    "CHB13",
+    "CHB14",
+    "CHB01",
+    "CHB03",
+    "CHB05",
+    "CHB08",
+    "CHB02",
+    "CHB07",
+    "CHB19"
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "training_counts": {
+        "patients": 8,
+        "positive_windows": 219,
+        "seizure_events": 48
+      },
+      "training_patients": [
+        "CHB13",
+        "CHB14",
+        "CHB01",
+        "CHB03",
+        "CHB05",
+        "CHB08",
+        "CHB02",
+        "CHB07"
+      ],
+      "validation_counts": {
+        "patients": 2,
+        "positive_windows": 91,
+        "seizure_events": 30
+      },
+      "validation_has_zero_positive_windows": false,
+      "validation_patients": [
+        "CHB12",
+        "CHB19"
+      ]
+    },
+    {
+      "fold": 2,
+      "training_counts": {
+        "patients": 8,
+        "positive_windows": 257,
+        "seizure_events": 65
+      },
+      "training_patients": [
+        "CHB12",
+        "CHB14",
+        "CHB01",
+        "CHB03",
+        "CHB05",
+        "CHB08",
+        "CHB02",
+        "CHB19"
+      ],
+      "validation_counts": {
+        "patients": 2,
+        "positive_windows": 53,
+        "seizure_events": 13
+      },
+      "validation_has_zero_positive_windows": false,
+      "validation_patients": [
+        "CHB13",
+        "CHB07"
+      ]
+    },
+    {
+      "fold": 3,
+      "training_counts": {
+        "patients": 8,
+        "positive_windows": 282,
+        "seizure_events": 67
+      },
+      "training_patients": [
+        "CHB12",
+        "CHB13",
+        "CHB01",
+        "CHB03",
+        "CHB05",
+        "CHB08",
+        "CHB07",
+        "CHB19"
+      ],
+      "validation_counts": {
+        "patients": 2,
+        "positive_windows": 28,
+        "seizure_events": 11
+      },
+      "validation_has_zero_positive_windows": false,
+      "validation_patients": [
+        "CHB14",
+        "CHB02"
+      ]
+    },
+    {
+      "fold": 4,
+      "training_counts": {
+        "patients": 8,
+        "positive_windows": 230,
+        "seizure_events": 66
+      },
+      "training_patients": [
+        "CHB12",
+        "CHB13",
+        "CHB14",
+        "CHB03",
+        "CHB05",
+        "CHB02",
+        "CHB07",
+        "CHB19"
+      ],
+      "validation_counts": {
+        "patients": 2,
+        "positive_windows": 80,
+        "seizure_events": 12
+      },
+      "validation_has_zero_positive_windows": false,
+      "validation_patients": [
+        "CHB01",
+        "CHB08"
+      ]
+    },
+    {
+      "fold": 5,
+      "training_counts": {
+        "patients": 8,
+        "positive_windows": 252,
+        "seizure_events": 66
+      },
+      "training_patients": [
+        "CHB12",
+        "CHB13",
+        "CHB14",
+        "CHB01",
+        "CHB08",
+        "CHB02",
+        "CHB07",
+        "CHB19"
+      ],
+      "validation_counts": {
+        "patients": 2,
+        "positive_windows": 58,
+        "seizure_events": 12
+      },
+      "validation_has_zero_positive_windows": false,
+      "validation_patients": [
+        "CHB03",
+        "CHB05"
+      ]
+    }
+  ],
+  "manifest_hash": "68a1edfc8809a52af62e787891831944a8a1dab8c507796eeb0f53ac570f6991",
+  "seed": 42,
+  "test_patients": [
+    "CHB04",
+    "CHB06",
+    "CHB09",
+    "CHB10",
+    "CHB11",
+    "CHB15",
+    "CHB16",
+    "CHB17",
+    "CHB18",
+    "CHB20"
+  ],
+  "window_config": {
+    "positive_overlap_seconds": 1.0,
+    "samples_per_channel": 5120,
+    "stride_seconds": 20,
+    "window_seconds": 20
+  }
+}
